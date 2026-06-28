@@ -1,0 +1,141 @@
+.navbar {
+  position: sticky;
+  top: 18px;
+  z-index: 9999;
+
+  max-width: 1350px;
+  min-height: 100px;
+  margin: 18px auto 30px;
+  padding: 24px 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  background: rgba(6, 20, 38, 0.97);
+  border: 1px solid #0b75c9;
+  border-radius: 28px;
+
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  color: #1686ff;
+  font-size: 34px;
+}
+
+/* Gap between Nadun Kavishka and Home */
+.navbar nav {
+  margin-left: 120px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+
+  list-style: none;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+}
+
+.nav-links a,
+.nav-links button {
+  border: none;
+  background: transparent;
+  color: #d6e8ff;
+  cursor: pointer;
+  text-decoration: none;
+
+  font-size: 19px;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+  color: #1686ff;
+}
+
+.nav-links .nav-active {
+  color: #1686ff;
+}
+
+@media (max-width: 1100px) {
+  .navbar {
+    padding: 20px 35px;
+  }
+
+  .navbar nav {
+    margin-left: 60px;
+  }
+
+  .logo {
+    font-size: 27px;
+  }
+
+  .nav-links {
+    gap: 25px;
+  }
+
+  .nav-links a,
+  .nav-links button {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    top: 8px;
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .navbar nav {
+    margin-left: 0;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .logo-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 28px;
+  }
+
+  .nav-links a,
+  .nav-links button {
+    font-size: 16px;
+  }
+}
